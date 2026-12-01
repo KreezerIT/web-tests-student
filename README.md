@@ -1,4 +1,4 @@
-[ПР-1](https://github.com/KreezerIT/web-tests-student/pull/1) с UI тестом авторизации (практика) - описал TL;DR 
+[ПР-1](https://github.com/KreezerIT/web-tests-student/pull/1) с UI тестом авторизации (практика) - описал TL;DR   
 [ПР-2](https://github.com/KreezerIT/web-tests-student/pull/2) с архитектурой UI тестов
 
 ---
