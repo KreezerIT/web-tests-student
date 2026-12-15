@@ -1,5 +1,6 @@
 [ПР-1](https://github.com/KreezerIT/web-tests-student/pull/1) с UI тестом авторизации (практика) - описал TL;DR   
 [ПР-2](https://github.com/KreezerIT/web-tests-student/pull/2) с архитектурой UI тестов
+[ПР-3](https://github.com/KreezerIT/web-tests-student/pull/3) с лабораторной №4 (E2E тесты на Playwright)
 
 ---
 
